@@ -97,5 +97,5 @@ plt.tight_layout()
 #     color="royalblue",
 #     label="vi"
 # )
-plt.savefig("./bilder/Aprespons.png")
+# plt.savefig("./bilder/Aprespons.png")
 plt.show()

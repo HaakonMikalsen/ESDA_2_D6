@@ -47,7 +47,7 @@ t100 = np.array([element for element in t100],dtype=float)
 
 # null
 dataFile = codecs.open(networkFilePath, encoding="utf-8", errors="ignore")
-networkFilePath = dir_path+r"/data/100 kohm last open loop.csv"
+networkFilePath = dir_path+r"/data/openloop.csv"
 
 skipLinesStart = 29
 skipLinesEnd = -1
@@ -133,7 +133,7 @@ plt.tight_layout()
 
 
 
-plt.savefig("./bilder/LAST.png")
+# plt.savefig("./bilder/LAST.png")
 plt.show()
 
 # plt.plot(
